@@ -1,0 +1,15 @@
+1- abro os olhos
+2- levanto
+3- o ventilador está ligado? SIM
+    1- desligo o ventilador
+    2- Janelas fechadas ? SIM
+        1-abro as janelas
+    3- NÃO
+        1-deixo como está
+
+4- NÃO 
+    1- deixo como está 
+    2- Janelas fechadas ? SIM
+        1-abro as janelas
+    3- NÃO
+        1-deixo como está
